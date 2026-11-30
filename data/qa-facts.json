@@ -1,0 +1,22 @@
+{
+  "GT01-01": "Mốc áp dụng 31/12/2024. Xe mô tô hai bánh có dung tích 150 cm³.",
+  "GT01-02": "Giấy phép A1 cấp theo luật mới từ 01/01/2025. Xe mô tô hai bánh có dung tích 150 cm³.",
+  "GT01-04": "Xe mô tô hai bánh đúng 125 cm³. Cần xét quy định tại 31/12/2024 và A1 cấp mới từ 01/01/2025.",
+  "GT01-05": "Giấy phép A1 cấp ngày 31/12/2024, chưa đổi hoặc cấp lại. Xét từ 01/01/2025 với xe mô tô hai bánh 150 cm³.",
+  "GT03-01": "Mốc áp dụng 31/12/2024. Xét ngoại lệ về tuổi trẻ em khi xe máy chở tối đa hai người.",
+  "GT03-02": "Mốc áp dụng 01/01/2025. Trẻ đúng 12 tuổi.",
+  "GT03-03": "Xe máy chở một người lớn và một trẻ 13 tuổi. Xét riêng ngoại lệ trẻ em tại 31/12/2024 và 01/01/2025.",
+  "GT03-04": "Mốc áp dụng 01/01/2025. Ca hỏi liên quan đến người khuyết tật và xe máy chở tối đa hai người.",
+  "TH01-01": "Mốc quan sát 01/04/2026. Hỏi về ngưỡng GTGT trong bản Nghị định 68 đã ban hành lúc đó.",
+  "TH01-02": "Mốc quan sát 15/05/2026. Hộ kinh doanh có doanh thu năm đúng 1 tỷ đồng. Xét Điều 3 Nghị định 68/2026/NĐ-CP đã sửa.",
+  "TH01-03": "So sánh văn bản có thể tra cứu tại 01/04/2026 và 15/05/2026.",
+  "TH01-05": "Rà soát ngày 15/05/2026. Hộ có doanh thu năm 800 triệu đồng, đã khai và nộp GTGT theo ngưỡng ban đầu.",
+  "DN01-01": "Mốc áp dụng 30/06/2025. Hồ sơ thành lập công ty cổ phần, xét khoản 3 Điều 22.",
+  "DN01-02": "Thành lập công ty cổ phần ngày 01/07/2025. Công ty có chủ sở hữu hưởng lợi.",
+  "DN01-03": "Công ty cổ phần có chủ sở hữu hưởng lợi. So sánh khoản 3 Điều 22 tại 30/06/2025 và 01/07/2025.",
+  "DN01-04": "Đăng ký công ty cổ phần ngày 01/07/2025. Công ty không có chủ sở hữu hưởng lợi.",
+  "DN04-01": "Mốc áp dụng 30/06/2025. Công ty cổ phần xem xét hoàn trả một phần vốn góp theo điểm a khoản 5 Điều 112.",
+  "DN04-02": "Tại 01/07/2025, công ty thành lập được 28 tháng và đã đăng ký tạm ngừng 6 tháng. Xét riêng điều kiện thời gian.",
+  "DN04-03": "Tại 01/07/2025, công ty thành lập được 30 tháng và đã đăng ký tạm ngừng 6 tháng rồi hoạt động lại. Xét riêng điều kiện thời gian.",
+  "DN04-04": "So sánh điều kiện thời gian hoàn trả vốn tại điểm a khoản 5 Điều 112 giữa 30/06/2025 và 01/07/2025."
+}

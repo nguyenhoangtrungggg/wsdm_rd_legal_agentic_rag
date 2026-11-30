@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# External resources and local experiment outputs
+/external/
+/runs/
+/results/
+/artifacts/
+*.sqlite
+*.sqlite-*
+.env.*
+!.env.example

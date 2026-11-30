@@ -1,0 +1,45 @@
+{
+  "corpus": {
+    "sqlite": "external/corpus.sqlite",
+    "legacy_sources": [
+      {
+        "path": "external/82203.json",
+        "law_id": 82203,
+        "code": "23/2008/QH12",
+        "articles": {
+          "30": "82203:article:30",
+          "59": "82203:article:59"
+        }
+      }
+    ]
+  },
+  "inputs": "data/questions.jsonl",
+  "gold": "data/gold.jsonl",
+  "qrels_draft": "data/qrels-draft.jsonl",
+  "retrieval": {
+    "bm25_k": 500,
+    "top_k": 5,
+    "max_sequence_tokens": 2048,
+    "qwen_query_instruction": "Given a Vietnamese legal question, retrieve statutory articles that provide the legal basis to answer it, including applicable amendments and transitional provisions.",
+    "models": [
+      {
+        "id": "Qwen/Qwen3-Embedding-0.6B",
+        "scoring": "cosine"
+      },
+      {
+        "id": "Qwen/Qwen3-Embedding-4B",
+        "scoring": "cosine"
+      },
+      {
+        "id": "AITeamVN/Vietnamese_Embedding",
+        "scoring": "dot_product"
+      }
+    ]
+  },
+  "qa": {
+    "model": "qwen/qwen3-30b-a3b-instruct-2507",
+    "agy_model": "gemini-3.8-flash-low",
+    "temperature": 0,
+    "shots": 0
+  }
+}
